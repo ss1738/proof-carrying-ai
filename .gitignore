@@ -19,3 +19,4 @@ status.json
 fuzz/logs/
 
 .ordeal/
+*.egg-info/
